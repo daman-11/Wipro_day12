@@ -1,0 +1,1 @@
+﻿Console.WriteLine("SQL practice project. Queries are available in the text file - database_queries.");
